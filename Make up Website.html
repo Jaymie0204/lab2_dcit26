@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Makeup Products — Practice Page</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      line-height: 1.5;
+      margin: 0;
+      padding: 1rem;
+      background: #fff8fb;
+      color: #2b1b2f;
+    }
+    header, footer {
+      background: #b24d8a;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+    }
+    main {
+      margin: 1rem 0;
+      background: white;
+      padding: 1rem;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(43,27,47,0.06);
+    }
+    nav a {
+      color: #ffe6f2;
+      text-decoration: none;
+      margin-right: 0.75rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1, h2 {
+      margin: 0.25rem 0 0.75rem 0;
+    }
+    .product-list a {
+      color: #b24d8a;
+      text-decoration: none;
+    }
+    .product-list a:hover { text-decoration: underline; }
+    code {
+      background: #fff0f8;
+      padding: 0.15rem 0.35rem;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+    @media (max-width: 480px) {
+      body { padding: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Makeup Products — Practice Page</h1>
+    <nav>
+      <a href="#featured">Featured</a>
+      <a href="#categories">Categories</a>
+      <a href="#how-to">How to Apply</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="featured">
+      <h2>Featured Products</h2>
+      <p>Below are a few example product links (external and internal):</p>
+      <p class="product-list">
+        <a href="https://www.sephora.com" target="_blank" rel="noopener noreferrer">Sephora</a>
+        |
+        <a href="https://www.ulta.com" target="_blank" rel="noopener noreferrer">Ulta Beauty</a>
+        |
+        <a href="#categories">See product categories on this page</a>
+      </p>
+    </section>
+
+    <section id="categories">
+      <h2>Product Categories (unordered list)</h2>
+      <p>Use an unordered list when order doesn't matter.</p>
+      <ul>
+        <li>Face: foundation, concealer, setting powder</li>
+        <li>Eyes: eyeshadow palette, eyeliner, mascara</li>
+        <li>Lips: lipstick, lip gloss, lip liner</li>
+        <li>Tools: brushes, sponges, tweezers</li>
+      </ul>
+
+      <h3>Recommended Items</h3>
+      <ul>
+        <li><a href="https://www.example.com/foundation" target="_blank" rel="noopener noreferrer">Long-wear Foundation</a></li>
+        <li><a href="https://www.example.com/palette" target="_blank" rel="noopener noreferrer">Neutral Eyeshadow Palette</a></li>
+        <li><a href="https://www.example.com/lipstick" target="_blank" rel="noopener noreferrer">Creamy Lipstick</a></li>
+      </ul>
+    </section>
+
+    <section id="how-to">
+      <h2>How to Create a Simple Makeup Look (ordered list)</h2>
+      <p>Use an ordered list for steps that should happen in sequence.</p>
+      <ol>
+        <li>Prep skin: cleanse, moisturize, and apply primer.</li>
+        <li>Apply foundation and concealer where needed; set with powder.</li>
+        <li>Apply eyeshadow, liner, and mascara.</li>
+        <li>Apply blush and highlighter to the cheeks.</li>
+        <li>Finish with lip color and a setting spray.</li>
+      </ol>
+
+      <h3>Quick Tips</h3>
+      <ul>
+        <li>Match foundation to your jawline in natural light.</li>
+        <li>Tap rather than rub concealer for better coverage.</li>
+        <li>Use a clean brush for blending eyeshadow.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact / Extra practice</h2>
+      <p>Try editing this page to practice links and lists:</p>
+      <ul>
+        <li>Add your favorite makeup brands as links.</li>
+        <li>Create an ordered skincare morning routine.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>Makeup practice page — demonstrates &lt;a&gt; for hyperlinks, &lt;ul&gt; for unordered lists, and &lt;ol&gt; for ordered lists.</small>
+  </footer>
+</body>
+</html>
